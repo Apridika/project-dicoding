@@ -68,7 +68,7 @@ main {
   flex: 3;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 30px;
 }
 
 article {
@@ -98,13 +98,14 @@ aside {
   align-items: center;
   display: flex;
   flex-direction: column;
-  height: 360px;
+  height: fit-content;
   margin-top: 20px;
 }
 
 aside img {
   border-radius: 10%;
-  width: 50%;
+  max-width: 70%;
+  height: auto;
 }
 
 footer {
@@ -122,4 +123,17 @@ footer a {
 
 footer a:hover {
   color: #7d7d7d;
+}
+
+
+/* query */
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  aside {
+    order: -1;
+  }
 }
